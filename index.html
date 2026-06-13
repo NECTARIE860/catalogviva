@@ -1,0 +1,82 @@
+!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>catalog.viva-scim.ro</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, sans-serif; }
+        body { background-color: #1a1a1a; color: #e0e0e0; padding-bottom: 40px; }
+        .hdr { background-color: #800020; padding: 15px; display: flex; justify-content: space-between; font-size: 14px; }
+        .prof { padding: 20px 15px; background-color: #262626; border-bottom: 1px solid #333; }
+        .name { font-size: 19px; font-weight: bold; color: #f5f5f5; margin-bottom: 15px; }
+        .tabs { display: flex; border-bottom: 1px solid #444; margin-bottom: 10px; }
+        .tab { flex: 1; text-align: center; padding: 12px 0; font-size: 14px; color: #888; cursor: pointer; border-bottom: 2px solid transparent; user-select: none; }
+        .tab.act { color: white; border-bottom: 2px solid white; font-weight: bold; }
+        .cont { padding: 15px; max-width: 600px; margin: 0 auto; }
+        .sec { display: none; } .sec.act { display: block; }
+        .card { background-color: #262626; border-radius: 6px; border: 1px solid #333; margin-bottom: 20px; padding: 15px; }
+        .c-hdr { background-color: #004d1a; color: white; padding: 10px; margin: -15px -15px 15px -15px; border-radius: 5px 5px 0 0; font-size: 16px; text-align: center; }
+        .txt { font-style: italic; color: #aaa; margin-bottom: 15px; font-size: 14px; }
+        .grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+        .pil { background-color: #2c3e50; color: #a5b1c2; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: 500; border: 1px solid #3d566e; display: inline-block; }
+        .abs { border: 1px solid #ffb300; color: #ffb300; background-color: transparent; padding: 6px 12px; border-radius: 20px; font-size: 13px; font-weight: bold; }
+        .abs.nem { border-color: #555; color: #a5b1c2; font-weight: 500; }
+        .ftr { font-size: 15px; color: #ccc; border-top: 1px solid #3a3a3a; padding-top: 12px; margin-top: 10px; }
+        .box { background-color: #262626; border: 1px solid #333; border-radius: 6px; padding: 12px 15px; margin-bottom: 15px; font-size: 15px; font-weight: bold; width: fit-content; display: inline-block; margin-right: 10px; }
+        .info-p { font-size: 13.5px; color: #aaa; line-height: 1.5; margin-top: 15px; padding: 0 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="hdr">
+        <div style="color:white;cursor:pointer;">☰</div>
+        <div><strong>Școala Gimnazială „Grigore Antipa”</strong><br>Botoșani</div>
+        <div style="color:white;cursor:pointer;">⋮</div>
+    </div>
+
+    <div class="prof">
+        <div class="name">Ciobanu Nectarie (a VII-a C 2025)</div>
+        <div class="tabs">
+            <div class="tab act" onclick="sw('note',this)">📝 Note</div>
+            <div class="tab" onclick="sw('absente',this)">🔏 Absențe</div>
+        </div>
+    </div>
+
+    <div class="cont">
+        <!-- ================= NOTE ================= -->
+        <div id="s-note" class="sec act">
+            <div class="card"><div class="c-hdr">Limba și literatura română</div><div class="grid"><div class="pil">9/25IX</div><div class="pil">7/17X</div><div class="pil">5/26XI</div><div class="pil">7/02XII</div><div class="pil">9/14I</div><div class="pil">8/11II</div><div class="pil">5/27III</div><div class="pil">9/29IV</div><div class="pil">9/02VI</div></div><div class="ftr">Media curentă: 8</div></div>
+            <div class="card"><div class="c-hdr">Limba engleză</div><div class="grid"><div class="pil">10/14XI</div><div class="pil">10/21XI</div><div class="pil">10/12I</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Limba franceză</div><div class="grid"><div class="pil">9/23X</div><div class="pil">6/28I</div><div class="pil">10/19II</div><div class="pil">9/26III</div></div><div class="ftr">Media curentă: 9</div></div>
+            <div class="card"><div class="c-hdr">Limba latină</div><div class="grid"><div class="pil">10/10XI</div><div class="pil">9/09XII</div><div class="pil">10/27IV</div><div class="pil">10/25V</div></div><div class="ftr">Media finală: 10.00</div></div>
+            <div class="card"><div class="c-hdr">Matematică</div><div class="grid"><div class="pil">7/01X</div><div class="pil">7/23X</div><div class="pil">9/12XI</div><div class="pil">6/11XII</div><div class="pil">9/21I</div><div class="pil">5/09II</div><div class="pil">10/09III</div><div class="pil">5/19III</div><div class="pil">8/25V</div><div class="pil">10/13VI</div></div><div class="ftr">Media curentă: 8</div></div>
+            <div class="card"><div class="c-hdr">Fizică</div><div class="grid"><div class="pil">9/22X</div><div class="pil">4/10XII</div><div class="pil">8/04II</div><div class="pil">4/18III</div></div><div class="ftr">Media curentă: 6</div></div>
+            <div class="card"><div class="c-hdr">Chimie</div><div class="grid"><div class="pil">5/24X</div><div class="pil">5/21XI</div><div class="pil">9/27I</div><div class="pil">6/27III</div><div class="pil">8/12VI</div></div><div class="ftr">Media curentă: 6</div></div>
+            <div class="card"><div class="c-hdr">Biologie</div><div class="grid"><div class="pil">10/17X</div><div class="pil">9/27XI</div><div class="pil">7/20II</div><div class="pil">8/26III</div><div class="pil">9/15V</div><div class="pil">10/10VI</div></div><div class="ftr">Media curentă: 9</div></div>
+            <div class="card"><div class="c-hdr">Istorie</div><div class="grid"><div class="pil">10/06XI</div><div class="pil">10/20XI</div><div class="pil">9/26III</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Geografie</div><div class="grid"><div class="pil">6/14X</div><div class="pil">9/25XI</div><div class="pil">9/03II</div><div class="pil">10/10III</div><div class="pil">4/12V</div><div class="pil">10/02VI</div></div><div class="ftr">Media curentă: 8</div></div>
+            <div class="card"><div class="c-hdr">Educație pentru Cetățenie Democratică</div><div class="grid"><div class="pil">10/22X</div><div class="pil">10/10XII</div><div class="pil">10/18II</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Religie</div><div class="grid"><div class="pil">10/20X</div><div class="pil">10/08XII</div><div class="pil">10/16II</div><div class="pil">10/11V</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Educație muzicală</div><div class="grid"><div class="pil">10/17X</div><div class="pil">8/12XII</div><div class="pil">9/20III</div><div class="pil">10/12VI</div></div><div class="ftr">Media finală: 9.00</div></div>
+            <div class="card"><div class="c-hdr">Educație fizică și sport</div><div class="grid"><div class="pil">10/23X</div><div class="pil">10/09XII</div><div class="pil">10/10II</div><div class="pil">10/19III</div><div class="pil">10/12V</div><div class="pil">8/02VI</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Educație tehnologică</div><div class="grid"><div class="pil">8/10X</div><div class="pil">10/12XII</div><div class="pil">9/09I</div><div class="pil">10/29I</div><div class="pil">10/13II</div><div class="pil">10/20II</div><div class="pil">10/08V</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Informatică și TIC</div><div class="grid"><div class="pil">10/11XI</div><div class="pil">10/02XII</div><div class="pil">10/10II</div><div class="pil">10/10III</div><div class="pil">4/24III</div><div class="pil">10/09VI</div></div><div class="ftr">Media finală: 9.00</div></div>
+            <div class="card"><div class="c-hdr">Matematica aplicată - opțional</div><div class="grid"><div class="pil">9/15I</div><div class="pil">10/19II</div><div class="pil">6/26III</div><div class="pil">7/04VI</div></div><div class="ftr">Media finală: 8.00</div></div>
+            <div class="card"><div class="c-hdr">Consiliere și orientare</div><div class="txt">Nu s-a trecut nicio notă.</div><div class="ftr">Media curentă: -</div></div>
+            <div class="card"><div class="c-hdr">Purtare</div><div class="grid"><div class="pil">10/23X</div><div class="pil">10/19XII</div><div class="pil">10/20II</div><div class="pil">10/03IV</div></div><div class="ftr">Media curentă: 10</div></div>
+            <div class="card"><div class="c-hdr">Educație plastică</div><div class="grid"><div class="pil">10/21X</div><div class="pil">10/02XII</div><div class="pil">10/24III</div><div class="pil">10/26V</div></div><div class="ftr">Media curentă: 10</div></div>
+            
+            <div>
+                <div class="box">Total note: <span>96</span></div>
+                <div class="box">Încheiate: <span>4 / 19</span></div>
+                <div class="box">Medie generală: <span>9.00</span></div>
+            </div>
+            <p class="info-p">Media anuală generală se calculează ca medie aritmetică, cu două zecimale, prin rotunjire, a mediilor anuale de la toate disciplinele/modulele și de la purtare.</p>
+        </div>
+
+        <!-- ================= ABSENTE ================= -->
+        <div id="s-absente" class="sec">
+            <div class="card"><div class="c-hdr">Limba și literatura română</div><div class="txt">Nu s-a trecut nicio absență.</div><div class="ftr">Total: 0</div></div>
+            <div class="card"><div class="c-hdr">Limba engleză</div><div class="txt">Nu s-a trecut nicio absență.</div><div class="ftr">Total: 0</div></div>
+            <div class="card"><div class="c-hdr">Limba franceză</div><div class="grid"><div class="abs">8I</div><div class="abs nem">20V</div><div class="abs nem">21V</div></div><div class="ftr">Total: 3</div></div>
